@@ -172,18 +172,21 @@ CETV-4 职业教育,http://zv6.ott.mobaibox.com:6060/gitv/live1/G_CETV-4/
 宿迁公共,http://zv6.ott.mobaibox.com:6060/gitv/live1/G_SQGG/
 沭阳综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/JSGD-GW-SMS-shuyangzonghe/
 
+徐州1,http://zv6.ott.mobaibox.com:6060/cntv/live1/xzxwzh/
+徐州2,http://zv6.ott.mobaibox.com:6060/cntv/live1/xzjjsh/
+徐州3,http://zv6.ott.mobaibox.com:6060/cntv/live1/xzwyys/
 铜山,http://zv6.ott.mobaibox.com:6060/gitv/live1/G_TONGSHAN-1/
+新沂综合,http://zv6.ott.mobaibox.com:6060/gitv/live1/G_XZXYTV-1/
 贾汪新闻,http://zv6.ott.mobaibox.com:6060/gitv/live1/G_XUZHOUJW/
-睢宁综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/JSGD-SMS-xzsnzh/
-沛县新闻综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/JSGD-SMS-xzpxxwzh/
-沛县经济生活,http://zv6.ott.mobaibox.com:6060/cntv/live1/JSGD-SMS-xzpxsh/
+睢宁综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/xzsnzh/
 邳州综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/pzzonghe/
+沛县新闻综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/xzpxxwzh/
 
 连云港新闻综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/jslygxinwenzh/
 连云港生活频道,http://zv6.ott.mobaibox.com:6060/cntv/live1/jslyggonggongpd/
-赣榆,http://zv6.ott.mobaibox.com:6060/cntv/live1/HD-2500k-1080P-ganyutv/
-东海综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/jsdonghaixinwen/
 灌云综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/JSGD-GW-SMS-guanyunzh/
+东海综合,http://zv6.ott.mobaibox.com:6060/cntv/live1/jsdonghaixinwen/
+赣榆,http://zv6.ott.mobaibox.com:6060/cntv/live1/HD-2500k-1080P-ganyutv/
 灌南,http://zv6.ott.mobaibox.com:6060/gitv/live1/G_GUANNANZH/
 
 轮播频道,#genre#
